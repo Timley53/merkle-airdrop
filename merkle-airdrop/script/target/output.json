@@ -1,0 +1,50 @@
+[
+  {
+    "inputs": [
+      "0x35D2b886BA635F41dEb13015bb67Be592907C8A9",
+      "25000000000000000000"
+    ],
+    "proof": [
+      "0x1ffb32531cea86c03d2b96a38b1a110ea619f092da4226d9b1c9a1319dc9a372",
+      "0xe5ebd1e1b5a5478a944ecab36a9a954ac3b6b8216875f6524caa7a1d87096576"
+    ],
+    "root": "0x8e2fed73ccd6b2c6a18cb32a14b1bc06ef3725e16f7a273c31e8e6e5aa7f76a2",
+    "leaf": "0x9032ecb35c8af14495550e151a0c1c7431f16ee0b04c9407dc39098bd3911474"
+  },
+  {
+    "inputs": [
+      "0x76dA1dDdbc0A8b31491b7a3A92195a52AEA42FC6",
+      "25000000000000000000"
+    ],
+    "proof": [
+      "0x9032ecb35c8af14495550e151a0c1c7431f16ee0b04c9407dc39098bd3911474",
+      "0xe5ebd1e1b5a5478a944ecab36a9a954ac3b6b8216875f6524caa7a1d87096576"
+    ],
+    "root": "0x8e2fed73ccd6b2c6a18cb32a14b1bc06ef3725e16f7a273c31e8e6e5aa7f76a2",
+    "leaf": "0x1ffb32531cea86c03d2b96a38b1a110ea619f092da4226d9b1c9a1319dc9a372"
+  },
+  {
+    "inputs": [
+      "0x2ea3970Ed82D5b30be821FAAD4a731D35964F7dd",
+      "25000000000000000000"
+    ],
+    "proof": [
+      "0x4fd31fee0e75780cd67704fbc43caee70fddcaa43631e2e1bc9fb233fada2394",
+      "0xfa41dac7aa8717d0bcabcc13b6e64a573fe0a88d24c0fb2676a35cb998e8df98"
+    ],
+    "root": "0x8e2fed73ccd6b2c6a18cb32a14b1bc06ef3725e16f7a273c31e8e6e5aa7f76a2",
+    "leaf": "0x0c7ef881bb675a5858617babe0eb12b538067e289d35d5b044ee76b79d335191"
+  },
+  {
+    "inputs": [
+      "0xf6dBa02C01AF48Cf926579F77C9f874Ca640D91D",
+      "25000000000000000000"
+    ],
+    "proof": [
+      "0x0c7ef881bb675a5858617babe0eb12b538067e289d35d5b044ee76b79d335191",
+      "0xfa41dac7aa8717d0bcabcc13b6e64a573fe0a88d24c0fb2676a35cb998e8df98"
+    ],
+    "root": "0x8e2fed73ccd6b2c6a18cb32a14b1bc06ef3725e16f7a273c31e8e6e5aa7f76a2",
+    "leaf": "0x4fd31fee0e75780cd67704fbc43caee70fddcaa43631e2e1bc9fb233fada2394"
+  }
+]
